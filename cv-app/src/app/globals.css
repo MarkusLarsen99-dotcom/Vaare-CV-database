@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-accent: var(--accent);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-card: var(--card);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+:root {
+  /* Vaare brand colors */
+  --sjo: #004548;
+  --fersken: #FFD9B8;
+  --fersken-1: #FFE8D4;
+  --fersken-2: #FFF6ED;
+  --energi: #FC6806;
+  --liv: #00D1A7;
+
+  --primary: #004548;
+  --primary-foreground: #ffffff;
+  --accent: #FC6806;
+  --background: #FFF6ED;
+  --foreground: #004548;
+  --card: #ffffff;
+  --border: #FFE8D4;
+  --muted: #FFF6ED;
+  --muted-foreground: #7A6A60;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
